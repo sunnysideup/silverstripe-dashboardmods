@@ -32,6 +32,7 @@
                 <% if Dashboard.CanConfigurePanels %>
                 <a class="btn-dashboard-panel-configure" href="$ConfigLink">
                     <img loading="lazy" src="$resourceURL('sunnysideup/dashboardmods:client/images/settings-application.png')" />
+                </a>
                 <% end_if %>
                 <% if Dashboard.CanDeletePanels %>
                 <a class="btn-dashboard-panel-delete" href="$DeleteLink">
